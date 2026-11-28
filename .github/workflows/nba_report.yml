@@ -89,6 +89,11 @@ jobs:
       - name: Install dependencies
         if: github.event_name == 'workflow_dispatch' || steps.window.outputs.run_report == 'true'
         run: pip install -r requirements.txt
+      # NBA_ROSTER_AUDIT_DAILY_20261128
+      - name: Audit NBA roster once per day (shadow mode)
+        if: (github.event_name == 'workflow_dispatch' || github.event.schedule == '30 0 * * *') && (github.event_name == 'workflow_dispatch' || steps.window.outputs.run_report == 'true')
+        continue-on-error: true
+        run: python nba_roster_audit.py --all
 
       - name: Run daily report
         if: github.event_name == 'workflow_dispatch' || steps.window.outputs.run_report == 'true'
@@ -157,6 +162,9 @@ jobs:
             find reports/archives -type f -name '*.html' -exec git add -f -- {} +
           fi
           git add -f data/*.csv
+          if [ -f data/roster_status.json ]; then
+            git add -f data/roster_status.json
+          fi
 
           if git diff --cached --quiet; then
             echo "No changes to commit"
