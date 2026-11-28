@@ -588,6 +588,15 @@
 401909314,2026-11-25 08:00,2026-11-25,Detroit Pistons,Orlando Magic,DET,ORL,104,86,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
 401909315,2026-11-25 09:00,2026-11-25,Boston Celtics,Washington Wizards,BOS,WSH,131,116,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
 401909316,2026-11-25 11:00,2026-11-25,Dallas Mavericks,Denver Nuggets,DAL,DEN,120,101,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
+401909317,2026-11-26 06:00,2026-11-26,Miami Heat,Philadelphia 76ers,MIA,PHI,104,111,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
+401909318,2026-11-26 08:00,2026-11-26,Chicago Bulls,Charlotte Hornets,CHI,CHA,107,105,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
+401909319,2026-11-26 08:30,2026-11-26,Cleveland Cavaliers,New York Knicks,CLE,NY,102,121,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
+401909320,2026-11-26 08:30,2026-11-26,Minnesota Timberwolves,Oklahoma City Thunder,MIN,OKC,113,106,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
+401909321,2026-11-26 09:00,2026-11-26,LA Clippers,Memphis Grizzlies,LAC,MEM,97,115,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
+401909322,2026-11-26 09:00,2026-11-26,Brooklyn Nets,Milwaukee Bucks,BKN,MIL,104,97,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
+401909323,2026-11-26 09:30,2026-11-26,Phoenix Suns,Houston Rockets,PHX,HOU,104,116,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
+401909324,2026-11-26 11:00,2026-11-26,Sacramento Kings,Golden State Warriors,SAC,GS,110,129,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
+401909325,2026-11-26 11:00,2026-11-26,San Antonio Spurs,Portland Trail Blazers,SA,POR,111,116,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
 401909326,2026-11-28 08:00,2026-11-28,Miami Heat,New York Knicks,MIA,NY,108,105,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
 401909327,2026-11-28 08:30,2026-11-28,Milwaukee Bucks,Detroit Pistons,MIL,DET,98,113,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
 401909328,2026-11-28 08:30,2026-11-28,Philadelphia 76ers,Indiana Pacers,PHI,IND,111,87,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
@@ -599,19 +608,10 @@
 401909334,2026-11-28 10:30,2026-11-28,Denver Nuggets,Utah Jazz,DEN,UTAH,120,107,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
 401909335,2026-11-28 10:30,2026-11-28,New Orleans Pelicans,LA Clippers,NO,LAC,105,104,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
 401909336,2026-11-28 10:30,2026-11-28,Golden State Warriors,Portland Trail Blazers,GS,POR,94,116,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909317,2026-11-26 06:00,2026-11-26,Miami Heat,Philadelphia 76ers,MIA,PHI,104,111,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909318,2026-11-26 08:00,2026-11-26,Chicago Bulls,Charlotte Hornets,CHI,CHA,107,105,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909319,2026-11-26 08:30,2026-11-26,Cleveland Cavaliers,New York Knicks,CLE,NY,102,121,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909320,2026-11-26 08:30,2026-11-26,Minnesota Timberwolves,Oklahoma City Thunder,MIN,OKC,113,106,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909321,2026-11-26 09:00,2026-11-26,LA Clippers,Memphis Grizzlies,LAC,MEM,97,115,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909322,2026-11-26 09:00,2026-11-26,Brooklyn Nets,Milwaukee Bucks,BKN,MIL,104,97,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909323,2026-11-26 09:30,2026-11-26,Phoenix Suns,Houston Rockets,PHX,HOU,104,116,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909324,2026-11-26 11:00,2026-11-26,Sacramento Kings,Golden State Warriors,SAC,GS,110,129,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909325,2026-11-26 11:00,2026-11-26,San Antonio Spurs,Portland Trail Blazers,SA,POR,111,116,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401910046,2026-11-29 06:00,2026-11-29,Orlando Magic,Washington Wizards,ORL,WSH,0,0,False,Scheduled,3.5,219.5,ORL -3.5,⏳ Scheduled,
-401910047,2026-11-29 07:00,2026-11-29,Brooklyn Nets,Charlotte Hornets,BKN,CHA,0,0,False,Scheduled,-5.5,212.5,CHA -5.5,⏳ Scheduled,
-401910048,2026-11-29 09:00,2026-11-29,Indiana Pacers,Chicago Bulls,IND,CHI,0,0,False,Scheduled,-2.5,233.5,CHI -2.5,⏳ Scheduled,
-401910049,2026-11-29 09:00,2026-11-29,Oklahoma City Thunder,Milwaukee Bucks,OKC,MIL,0,0,False,Scheduled,12.5,228.5,OKC -12.5,⏳ Scheduled,
+401910046,2026-11-29 06:00,2026-11-29,Orlando Magic,Washington Wizards,ORL,WSH,0,0,False,Scheduled,5.5,218.5,ORL -5.5,⏳ Scheduled,
+401910047,2026-11-29 07:00,2026-11-29,Brooklyn Nets,Charlotte Hornets,BKN,CHA,0,0,False,Scheduled,-6.5,212.5,CHA -6.5,⏳ Scheduled,
+401910048,2026-11-29 09:00,2026-11-29,Indiana Pacers,Chicago Bulls,IND,CHI,0,0,False,Scheduled,1.5,231.5,IND -1.5,⏳ Scheduled,
+401910049,2026-11-29 09:00,2026-11-29,Oklahoma City Thunder,Milwaukee Bucks,OKC,MIL,0,0,False,Scheduled,12.5,222.5,OKC -12.5,⏳ Scheduled,
 401910050,2026-11-29 09:30,2026-11-29,Philadelphia 76ers,Houston Rockets,PHI,HOU,0,0,False,Scheduled,-13.5,219.5,HOU -13.5,⏳ Scheduled,
 401909326,2026-11-28 08:00,2026-11-28,Miami Heat,New York Knicks,MIA,NY,108,105,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
 401909327,2026-11-28 08:30,2026-11-28,Milwaukee Bucks,Detroit Pistons,MIL,DET,98,113,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
