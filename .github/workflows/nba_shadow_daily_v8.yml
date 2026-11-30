@@ -82,31 +82,4 @@ jobs:
         if: steps.window.outputs.active == 'true'
         run: |
           set -euo pipefail
-          git config user.name 'github-actions[bot]'
-          git config user.email 'github-actions[bot]@users.noreply.github.com'
-          for file in \
-            data/shadow/player_stats_2027.csv \
-            data/shadow/team_rotation_coverage_2027.csv \
-            data/shadow/team_rotation_review_2027.csv \
-            data/shadow/player_data_gaps_2027.csv \
-            data/shadow/team_signals_2027.csv \
-            data/shadow/forward_shadow_2027.csv; do
-            if [ -f "$file" ]; then git add -f -- "$file"; fi
-          done
-          git diff --cached --check
-          if git diff --cached --quiet; then
-            echo 'NO_NEW_SHADOW_DATA: nothing to publish.'
-            exit 0
-          fi
-          git commit -m 'Auto update NBA experimental player snapshots and shadow picks'
-          for attempt in 1 2 3; do
-            git pull --rebase origin main
-            if git push origin HEAD:main; then
-              echo 'SHADOW_PUBLISHED_OK'
-              exit 0
-            fi
-            echo "Push conflict attempt $attempt; retrying without force push"
-            sleep 5
-          done
-          echo 'ERROR: Failed to publish shadow snapshots; no force push performed.'
-          exit 1
+          python3 -u nba_shadow_publish_v9.py
