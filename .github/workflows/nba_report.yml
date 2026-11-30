@@ -171,7 +171,47 @@ jobs:
             exit 0
           fi
 
+          # NBA_SAFE_PUBLISH_REGENERATE_20261130
           git commit -m "Auto update NBA report"
-
-          git pull --rebase origin main
-          git push origin main
+          if git push origin HEAD:main; then
+            exit 0
+          fi
+          echo "Remote updated during report generation; recomputing from latest main."
+          for attempt in 1 2 3; do
+            git fetch origin main
+            # This runs only inside a fresh, disposable Actions runner.
+            git reset --hard origin/main
+            python daily_report_v3.py
+            python -m py_compile daily_report_v3.py
+            test -s reports/daily_report_v3.html
+            python - <<'PY_CHECK'
+          import pandas as pd
+          from pathlib import Path
+          d = pd.read_csv("data/prediction_log_v3.csv")
+          assert len(d) >= 10, "history unexpectedly short"
+          required = {"預測目標日期", "推薦等級", "推薦狀態", "推薦內容", "信心分數"}
+          assert required.issubset(set(d.columns)), "history columns missing"
+          h = Path("reports/daily_report_v3.html").read_text(encoding="utf-8")
+          assert all(x in h for x in ("NBA", "賽季", "總冠軍")), "report content incomplete"
+          PY_CHECK
+            git add -f reports/*.html
+            if [ -d reports/archives ]; then
+              find reports/archives -type f -name "*.html" -exec git add -f -- {} +
+            fi
+            git add -f data/*.csv
+            if [ -f data/roster_status.json ]; then
+              git add -f data/roster_status.json
+            fi
+            if git diff --cached --quiet; then
+              echo "Nothing new after checking latest remote."
+              exit 0
+            fi
+            git diff --cached --check
+            git commit -m "Auto update NBA report"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push raced with another writer; retry ${attempt}/3."
+          done
+          echo "Could not publish safely after three retries." >&2
+          exit 1
