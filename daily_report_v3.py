@@ -986,24 +986,22 @@ def calculate_recent_power_adjust(team_abbr, max_games=10):
 
 
 def get_team_power(team_abbr):
-    """V4-3：降低固定強度依賴，提高近期資料影響。
+    """NBA_V11_CURRENT_ROSTER_BASELINE.
 
-    固定強度只保留 25% 當保底參考。
-    主要依靠近10場與近30場自動更新，減少人工維護。
+    Dynamic recent 10/30-game component + bounded current-season roster evidence.
+    The old fixed annual team ranks are not used for new picks. The roster
+    portion is preliminary and not a calibrated player impact/availability model.
+    If evidence is missing/stale, the roster adjustment is neutral (0), never
+    silently copied from the old manual ranking.
     """
-    base_power = get_team_power_v3_base(team_abbr)
-
     short_adjust = calculate_recent_power_adjust(team_abbr, max_games=10)
     medium_adjust = calculate_recent_power_adjust(team_abbr, max_games=30)
-
     dynamic_power = (short_adjust * 0.65) + (medium_adjust * 0.35)
     dynamic_power = max(min(dynamic_power, 6.0), -6.0)
-
-    final_power = (base_power * 0.25) + dynamic_power
-
-    return round(final_power, 2)
-
-
+    # NBA_V11_CURRENT_ROSTER_BASELINE
+    from nba_roster_power_v11 import current_roster_component
+    roster_component = current_roster_component(team_abbr)
+    return round(dynamic_power + roster_component, 2)
 
 
 
