@@ -1,0 +1,112 @@
+name: NBA Shadow Forward Experiment (2027)
+
+permissions:
+  contents: write
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 7 * * *'   # 15:30 Asia/Taipei: daily player refresh after report
+    - cron: '30 13 * * *'  # 21:30 Asia/Taipei: capture later predictions
+    - cron: '15 22 * * *'  # 06:15 Asia/Taipei: capture overnight pre-tip predictions
+
+concurrency:
+  group: nba-shadow-forward-2027
+  cancel-in-progress: false
+
+jobs:
+  shadow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check experiment season window
+        id: window
+        run: |
+          python - <<'PY'
+          import os
+          from datetime import datetime, timezone, timedelta, date
+          today = datetime.now(timezone(timedelta(hours=8))).date()
+          active = date(2026,10,15) <= today <= date(2027,6,30)
+          print(f'Taiwan date: {today} | 2027 experiment enabled: {active}')
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
+              f.write(f'active={str(active).lower()}\n')
+          PY
+
+      - name: Setup Python
+        if: steps.window.outputs.active == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install requirements and verify scripts
+        if: steps.window.outputs.active == 'true'
+        run: |
+          set -euo pipefail
+          pip install -r requirements.txt
+          python -m py_compile \
+            nba_roster_audit.py \
+            nba_player_roster_shadow_v4.py \
+            nba_rotation_readiness_v5.py \
+            nba_team_signal_shadow_v6.py \
+            nba_shadow_forward_v7.py
+
+      - name: Daily player stats snapshot (15:30 TW or manual)
+        if: steps.window.outputs.active == 'true' && (github.event_name == 'workflow_dispatch' || github.event.schedule == '30 7 * * *')
+        run: |
+          set -euo pipefail
+          # Independent research data; never used by daily_report_v3.py.
+          python -u nba_player_roster_shadow_v4.py --season 2027 --out data/shadow --workers 4 --cache-hours 0
+          python -u nba_rotation_readiness_v5.py --season 2027 --folder data/shadow
+          python -u nba_team_signal_shadow_v6.py --season 2027 --folder data/shadow
+
+      - name: Capture forward-only shadow picks
+        if: steps.window.outputs.active == 'true'
+        run: |
+          set -euo pipefail
+          if [ ! -s data/shadow/team_signals_2027.csv ]; then
+            echo 'NO_SIGNAL_YET: daily refresh has not published a usable player signal.'
+            exit 0
+          fi
+          python -u nba_shadow_forward_v7.py \
+            --season 2027 \
+            --signal data/shadow/team_signals_2027.csv \
+            --log data/prediction_log_v3.csv \
+            --out data/shadow/forward_shadow_2027.csv
+
+      - name: Preserve research snapshots and immutable forward records
+        if: steps.window.outputs.active == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          for file in \
+            data/shadow/player_stats_2027.csv \
+            data/shadow/team_rotation_coverage_2027.csv \
+            data/shadow/team_rotation_review_2027.csv \
+            data/shadow/player_data_gaps_2027.csv \
+            data/shadow/team_signals_2027.csv \
+            data/shadow/forward_shadow_2027.csv; do
+            if [ -f "$file" ]; then git add -f -- "$file"; fi
+          done
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo 'NO_NEW_SHADOW_DATA: nothing to publish.'
+            exit 0
+          fi
+          git commit -m 'Auto update NBA experimental player snapshots and shadow picks'
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              echo 'SHADOW_PUBLISHED_OK'
+              exit 0
+            fi
+            echo "Push conflict attempt $attempt; retrying without force push"
+            sleep 5
+          done
+          echo 'ERROR: Failed to publish shadow snapshots; no force push performed.'
+          exit 1
