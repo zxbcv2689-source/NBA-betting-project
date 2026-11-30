@@ -597,32 +597,21 @@
 401909323,2026-11-26 09:30,2026-11-26,Phoenix Suns,Houston Rockets,PHX,HOU,104,116,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
 401909324,2026-11-26 11:00,2026-11-26,Sacramento Kings,Golden State Warriors,SAC,GS,110,129,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
 401909325,2026-11-26 11:00,2026-11-26,San Antonio Spurs,Portland Trail Blazers,SA,POR,111,116,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909326,2026-11-28 08:00,2026-11-28,Miami Heat,New York Knicks,MIA,NY,108,105,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909327,2026-11-28 08:30,2026-11-28,Milwaukee Bucks,Detroit Pistons,MIL,DET,98,113,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909328,2026-11-28 08:30,2026-11-28,Philadelphia 76ers,Indiana Pacers,PHI,IND,111,87,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909329,2026-11-28 08:30,2026-11-28,Brooklyn Nets,Toronto Raptors,BKN,TOR,100,124,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909330,2026-11-28 09:00,2026-11-28,Atlanta Hawks,Boston Celtics,ATL,BOS,87,86,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909331,2026-11-28 09:30,2026-11-28,Memphis Grizzlies,Minnesota Timberwolves,MEM,MIN,114,109,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909332,2026-11-28 10:00,2026-11-28,Dallas Mavericks,Phoenix Suns,DAL,PHX,113,109,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909333,2026-11-28 10:30,2026-11-28,Los Angeles Lakers,San Antonio Spurs,LAL,SA,96,99,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909334,2026-11-28 10:30,2026-11-28,Denver Nuggets,Utah Jazz,DEN,UTAH,120,107,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909335,2026-11-28 10:30,2026-11-28,New Orleans Pelicans,LA Clippers,NO,LAC,105,104,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401909336,2026-11-28 10:30,2026-11-28,Golden State Warriors,Portland Trail Blazers,GS,POR,94,116,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
-401910054,2026-11-30 04:30,2026-11-30,Miami Heat,Cleveland Cavaliers,MIA,CLE,11,7,False,In Progress,,,,🟢 LIVE,
-401910051,2026-11-30 05:00,2026-11-30,Los Angeles Lakers,Memphis Grizzlies,LAL,MEM,0,0,False,Scheduled,4.5,229.5,LAL -4.5,⏳ Scheduled,
-401910052,2026-11-30 05:00,2026-11-30,Boston Celtics,San Antonio Spurs,BOS,SA,0,0,False,Scheduled,-3.5,215.5,SA -3.5,⏳ Scheduled,
-401910053,2026-11-30 06:00,2026-11-30,Phoenix Suns,Utah Jazz,PHX,UTAH,0,0,False,Scheduled,4.5,221.5,PHX -4.5,⏳ Scheduled,
-401910055,2026-11-30 07:00,2026-11-30,Orlando Magic,Detroit Pistons,ORL,DET,0,0,False,Scheduled,-4.5,206.5,DET -4.5,⏳ Scheduled,
-401910056,2026-11-30 07:00,2026-11-30,Atlanta Hawks,New York Knicks,ATL,NY,0,0,False,Scheduled,-5.5,218.5,NY -5.5,⏳ Scheduled,
-401910057,2026-11-30 07:00,2026-11-30,Denver Nuggets,Toronto Raptors,DEN,TOR,0,0,False,Scheduled,2.5,223.5,DEN -2.5,⏳ Scheduled,
-401910058,2026-11-30 07:00,2026-11-30,New Orleans Pelicans,Portland Trail Blazers,NO,POR,0,0,False,Scheduled,-10.5,228.5,POR -10.5,⏳ Scheduled,
-401910059,2026-11-30 09:30,2026-11-30,LA Clippers,Golden State Warriors,LAC,GS,0,0,False,Scheduled,-2.5,216.5,GS -2.5,⏳ Scheduled,
-401910060,2026-11-30 10:00,2026-11-30,Minnesota Timberwolves,Sacramento Kings,MIN,SAC,0,0,False,Scheduled,9.5,219.5,MIN -9.5,⏳ Scheduled,
 401910046,2026-11-29 06:00,2026-11-29,Orlando Magic,Washington Wizards,ORL,WSH,116,91,True,Final,,,,🔴 FINAL,
 401910047,2026-11-29 07:00,2026-11-29,Brooklyn Nets,Charlotte Hornets,BKN,CHA,118,116,True,Final,,,,🔴 FINAL,
 401910048,2026-11-29 09:00,2026-11-29,Indiana Pacers,Chicago Bulls,IND,CHI,107,108,True,Final,,,,🔴 FINAL,
 401910049,2026-11-29 09:00,2026-11-29,Oklahoma City Thunder,Milwaukee Bucks,OKC,MIL,111,119,True,Final,,,,🔴 FINAL,
 401910050,2026-11-29 09:30,2026-11-29,Philadelphia 76ers,Houston Rockets,PHI,HOU,93,131,True,Final,,,,🔴 FINAL,
+401910054,2026-11-30 04:30,2026-11-30,Miami Heat,Cleveland Cavaliers,MIA,CLE,124,119,True,Final,,,,🔴 FINAL,
+401910051,2026-11-30 05:00,2026-11-30,Los Angeles Lakers,Memphis Grizzlies,LAL,MEM,103,95,True,Final,,,,🔴 FINAL,
+401910052,2026-11-30 05:00,2026-11-30,Boston Celtics,San Antonio Spurs,BOS,SA,105,126,True,Final,,,,🔴 FINAL,
+401910053,2026-11-30 06:00,2026-11-30,Phoenix Suns,Utah Jazz,PHX,UTAH,105,112,True,Final,,,,🔴 FINAL,
+401910055,2026-11-30 07:00,2026-11-30,Orlando Magic,Detroit Pistons,ORL,DET,108,101,True,Final,,,,🔴 FINAL,
+401910056,2026-11-30 07:00,2026-11-30,Atlanta Hawks,New York Knicks,ATL,NY,132,108,True,Final,,,,🔴 FINAL,
+401910057,2026-11-30 07:00,2026-11-30,Denver Nuggets,Toronto Raptors,DEN,TOR,105,118,True,Final,,,,🔴 FINAL,
+401910058,2026-11-30 07:00,2026-11-30,New Orleans Pelicans,Portland Trail Blazers,NO,POR,109,112,True,Final,,,,🔴 FINAL,
+401910059,2026-11-30 09:30,2026-11-30,LA Clippers,Golden State Warriors,LAC,GS,67,53,False,In Progress,,,,🟢 LIVE,
+401910060,2026-11-30 10:00,2026-11-30,Minnesota Timberwolves,Sacramento Kings,MIN,SAC,43,33,False,In Progress,,,,🟢 LIVE,
 401909326,2026-11-28 08:00,2026-11-28,Miami Heat,New York Knicks,MIA,NY,108,105,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
 401909327,2026-11-28 08:30,2026-11-28,Milwaukee Bucks,Detroit Pistons,MIL,DET,98,113,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
 401909328,2026-11-28 08:30,2026-11-28,Philadelphia 76ers,Indiana Pacers,PHI,IND,111,87,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
@@ -634,3 +623,8 @@
 401909334,2026-11-28 10:30,2026-11-28,Denver Nuggets,Utah Jazz,DEN,UTAH,120,107,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
 401909335,2026-11-28 10:30,2026-11-28,New Orleans Pelicans,LA Clippers,NO,LAC,105,104,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
 401909336,2026-11-28 10:30,2026-11-28,Golden State Warriors,Portland Trail Blazers,GS,POR,94,116,True,Final,,,,🔴 FINAL,NBA Cup - Group Play
+401910046,2026-11-29 06:00,2026-11-29,Orlando Magic,Washington Wizards,ORL,WSH,116,91,True,Final,,,,🔴 FINAL,
+401910047,2026-11-29 07:00,2026-11-29,Brooklyn Nets,Charlotte Hornets,BKN,CHA,118,116,True,Final,,,,🔴 FINAL,
+401910048,2026-11-29 09:00,2026-11-29,Indiana Pacers,Chicago Bulls,IND,CHI,107,108,True,Final,,,,🔴 FINAL,
+401910049,2026-11-29 09:00,2026-11-29,Oklahoma City Thunder,Milwaukee Bucks,OKC,MIL,111,119,True,Final,,,,🔴 FINAL,
+401910050,2026-11-29 09:30,2026-11-29,Philadelphia 76ers,Houston Rockets,PHI,HOU,93,131,True,Final,,,,🔴 FINAL,
