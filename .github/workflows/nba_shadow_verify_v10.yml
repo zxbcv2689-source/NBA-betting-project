@@ -1,0 +1,30 @@
+name: NBA Shadow Result Verification (2027)
+
+permissions:
+  contents: write
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 9 * * *' # 17:15 Taiwan time, after most NBA games are final
+
+concurrency:
+  group: nba-shadow-verify-2027
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify scores and publish independent shadow results
+        env:
+          PYTHONUNBUFFERED: '1'
+        run: |
+          set -euo pipefail
+          python3 -m py_compile nba_shadow_verify_v10.py
+          python3 -u nba_shadow_verify_v10.py --season 2027 --publish
