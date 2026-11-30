@@ -1020,97 +1020,192 @@ def injury_status_weight(status_text):
     return 0.0
 
 
-def fetch_auto_injury_adjustments(target_tw_date):
-    """
-    自動傷兵抓取入口。
-    目前先嘗試從 ESPN scoreboard 的 competitors 裡讀取 injuries。
-    如果資料源沒有提供 injuries，就回傳空表，不影響主程式。
-    """
-    rows = []
-    check_dates = [
-        target_tw_date - timedelta(days=1),
-        target_tw_date,
-        target_tw_date + timedelta(days=1),
-    ]
+# NBA_INJURY_FEED_V22_DATA_ONLY_20261130
+# IMPORTANT: status observations only. No auto point penalties until forward tests.
+ESPN_LEAGUE_INJURIES_V22_URL = (
+    "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries"
+)
+INJURY_V22_DETAIL_CSV = DATA_DIR / "injury_feed_v22_players.csv"
+INJURY_V22_AUTO_COLS = ["team_abbr", "team_name", "adjust", "note", "source", "created_at"]
+INJURY_V22_PLAYER_COLS = [
+    "team_abbr", "player_id", "player_name", "status", "detail",
+    "reported_at", "snapshot_tw", "data_state", "source"
+]
+INJURY_V22_ALIASES = {"GS": "GSW", "NY": "NYK", "NO": "NOP", "SA": "SAS", "UTAH": "UTA", "WSH": "WAS"}
 
-    for d in check_dates:
-        params = {"dates": espn_date(d)}
 
+def _injury_v22_norm_team(value):
+    code = str(value or "").strip().upper()
+    return INJURY_V22_ALIASES.get(code, code)
+
+
+def _injury_v22_scheduled_teams(target_tw_date):
+    """Read team identity from scoreboard; never use scoreboard injuries."""
+    teams = {}
+    errors = []
+    successful_requests = 0
+    for d in (target_tw_date - timedelta(days=1), target_tw_date,
+              target_tw_date + timedelta(days=1)):
         try:
-            data = request_json(ESPN_SCOREBOARD_URL, params=params)
-        except Exception as e:
-            print(f"自動傷兵抓取失敗：{d}，原因：{e}")
+            data = request_json(ESPN_SCOREBOARD_URL, params={"dates": espn_date(d)})
+            if not isinstance(data, dict) or not isinstance(data.get("events"), list):
+                raise ValueError("unexpected scoreboard structure")
+            successful_requests += 1
+            for event in data["events"]:
+                when = parse_espn_datetime_to_taiwan(event.get("date"))
+                if when is None or when.date() != target_tw_date:
+                    continue
+                competitions = event.get("competitions") or []
+                for competition in competitions[:1]:
+                    for side in competition.get("competitors") or []:
+                        t = side.get("team") or {}
+                        code = _injury_v22_norm_team(t.get("abbreviation"))
+                        if code:
+                            teams[code] = str(t.get("displayName") or code)
+        except Exception as exc:
+            errors.append(type(exc).__name__ + ": " + str(exc)[:90])
+    return teams, successful_requests, errors
+
+
+# NBA_INJURY_V22_REPAIR_NAME_FALLBACK
+
+def _injury_v22_parse_feed(doc, snapshot_tw):
+    """ESPN 當下傷兵快照；player ID 不是必要欄位，不能因缺 ID 遺失整批資料。
+
+    資料少於聯盟合理筆數時，標為不可用，絕不可說「沒有傷兵」。
+    """
+    if not isinstance(doc, dict) or not isinstance(doc.get("injuries"), list):
+        raise ValueError("ESPN injuries 缺少 injuries 陣列")
+    result = {}
+    raw_count = 0
+    missing_identity = 0
+    for group in doc["injuries"]:
+        if not isinstance(group, dict):
             continue
-
-        for event in data.get("events", []):
-            competition = event.get("competitions", [{}])[0]
-            competitors = competition.get("competitors", [])
-
-            start_tw = parse_espn_datetime_to_taiwan(event.get("date"))
-            if not start_tw or start_tw.date() != target_tw_date:
+        group_team = group.get("team") or {}
+        if not isinstance(group_team, dict):
+            group_team = {}
+        items = group.get("injuries") or []
+        if not isinstance(items, list):
+            continue
+        for item in items:
+            if not isinstance(item, dict):
                 continue
+            raw_count += 1
+            athlete = item.get("athlete") or {}
+            if not isinstance(athlete, dict):
+                missing_identity += 1
+                continue
+            athlete_team = athlete.get("team") or {}
+            if not isinstance(athlete_team, dict):
+                athlete_team = {}
+            team = _injury_v22_norm_team(
+                group_team.get("abbreviation") or athlete_team.get("abbreviation"))
+            name = str(athlete.get("displayName") or athlete.get("fullName") or "").strip()
+            if not team or not name:
+                missing_identity += 1
+                continue
+            pid = str(athlete.get("id") or "").strip()  # 可空；以隊名 + 姓名後備比對
+            t = item.get("type") or {}
+            if not isinstance(t, dict):
+                t = {}
+            status = str(item.get("status") or t.get("description") or t.get("name")
+                         or "Unknown").strip()
+            detail_obj = item.get("details") or {}
+            if not isinstance(detail_obj, dict):
+                detail_obj = {}
+            details = " ".join(str(detail_obj.get(k) or "").strip()
+                               for k in ("type", "detail", "location")
+                               if detail_obj.get(k))
+            record = {
+                "team_abbr": team, "player_id": pid, "player_name": name,
+                "status": status, "detail": details,
+                "reported_at": str(item.get("date") or ""),
+                "snapshot_tw": snapshot_tw, "data_state": "REPORTED_NOT_FINAL_LINEUP",
+                "source": "espn_league_injuries",
+            }
+            # ESPN 有時不附 ID；不可誤刪，但同名同隊需去重。
+            normalized_name = "".join(c for c in name.casefold() if c.isalnum())
+            key = (team, normalized_name)
+            old = result.get(key)
+            if old is None or (not old["player_id"] and pid):
+                result[key] = record
+    rows = list(result.values())
+    unique_teams = len({r["team_abbr"] for r in rows})
+    if raw_count == 0 or len(rows) < 20 or unique_teams < 10:
+        raise ValueError(
+            "傷兵資料疑似不完整：原始=%d、可解析=%d、隊伍=%d、缺識別=%d；"
+            "拒絕當成零傷兵" % (raw_count, len(rows), unique_teams, missing_identity))
+    return rows
 
-            for c in competitors:
-                team = c.get("team", {})
-                team_abbr = str(team.get("abbreviation", "")).strip().upper()
-                team_abbr = NBA_ABBR_FIX.get(team_abbr, team_abbr)
-                team_name = str(team.get("displayName", "")).strip()
 
-                injuries = c.get("injuries", []) or []
+def _injury_v22_build(target_tw_date):
+    """Build game-team report and full player evidence, with fail-safe semantics."""
+    teams, schedule_ok, schedule_errors = _injury_v22_scheduled_teams(target_tw_date)
+    stamp = tw_now_text()
+    injuries = []
+    feed_state = "UNAVAILABLE"
+    reason = ""
+    try:
+        data = request_json(ESPN_LEAGUE_INJURIES_V22_URL)
+        injuries = _injury_v22_parse_feed(data, stamp)
+        feed_state = "REPORTED_NOT_FINAL_LINEUP"
+    except Exception as exc:
+        reason = type(exc).__name__ + ": " + str(exc)[:90]
+    by_team = {}
+    for r in injuries:
+        by_team.setdefault(r["team_abbr"], []).append(r)
+    rows = []
+    for team, name in sorted(teams.items()):
+        matching = by_team.get(team, [])
+        if feed_state == "UNAVAILABLE":
+            note = "ESPN 傷兵來源取得失敗；狀態未知，不代表無傷兵"
+        elif matching:
+            preview = [r["player_name"] + " (" + r["status"] + ")" for r in matching[:6]]
+            tail = f"；另有 {len(matching)-6} 人" if len(matching) > 6 else ""
+            note = "ESPN 通報：" + "；".join(preview) + tail + "（非最終出賽名單）"
+        else:
+            note = "ESPN 傷兵名單未列出此隊球員；不代表全員健康或確定出賽"
+        rows.append({
+            "team_abbr": team, "team_name": name,
+            "adjust": 0.0,  # data only. NEVER use raw injury statuses as point penalties.
+            "note": note, "source": "espn_league_injuries_v22_observe_only",
+            "created_at": stamp,
+        })
+    meta = {"scheduled_teams": len(teams), "schedule_requests_ok": schedule_ok,
+            "schedule_errors": schedule_errors, "feed_state": feed_state,
+            "feed_error": reason, "injury_rows": len(injuries),
+            "matched_scheduled_injuries": sum(len(by_team.get(team, [])) for team in teams)}
+    return rows, injuries, meta
 
-                total_adjust = 0.0
-                notes = []
 
-                for injury in injuries:
-                    athlete = injury.get("athlete", {}) or {}
-                    player_name = str(athlete.get("displayName", "")).strip()
-                    status = str(injury.get("status", "")).strip()
-                    detail = str(injury.get("details", "")).strip()
-
-                    weight = injury_status_weight(status)
-
-                    if weight != 0:
-                        total_adjust += weight
-
-                    note_parts = [x for x in [player_name, status, detail] if x]
-                    if note_parts:
-                        notes.append(" / ".join(note_parts))
-
-                # 避免單隊自動傷兵扣太誇張，先限制在 -5 到 +0
-                total_adjust = max(-5.0, min(0.0, total_adjust))
-
-                rows.append({
-                    "team_abbr": team_abbr,
-                    "team_name": team_name,
-                    "adjust": round(total_adjust, 2),
-                    "note": "；".join(notes) if notes else "ESPN 未提供傷兵資料",
-                    "source": "espn_scoreboard",
-                    "created_at": tw_now_text(),
-                })
-
-    df = pd.DataFrame(rows)
-
-    if df.empty:
-        return df
-
-    df = df.drop_duplicates(subset=["team_abbr"], keep="last")
-    return df
+def fetch_auto_injury_adjustments(target_tw_date):
+    """Return data-only, zero-point injury observations for scheduled teams."""
+    rows, _, meta = _injury_v22_build(target_tw_date)
+    print("INJURY_V22_SOURCE:", meta["feed_state"],
+          "scheduled_teams=", meta["scheduled_teams"],
+          "reported_players=", meta["injury_rows"])
+    return pd.DataFrame(rows, columns=INJURY_V22_AUTO_COLS)
 
 
 def save_auto_injury_adjustments(target_tw_date):
-    df = fetch_auto_injury_adjustments(target_tw_date)
-
-    if df is None or df.empty:
-        print("自動傷兵：目前沒有抓到資料")
-        return pd.DataFrame()
-
-    df.to_csv(
-        AUTO_INJURY_ADJUSTMENTS_CSV,
-        index=False,
-        encoding="utf-8-sig"
-    )
-
-    print("自動傷兵已儲存：", AUTO_INJURY_ADJUSTMENTS_CSV)
+    """Always refresh old auto CSV so stale penalty rows cannot survive API failure."""
+    rows, players, meta = _injury_v22_build(target_tw_date)
+    df = pd.DataFrame(rows, columns=INJURY_V22_AUTO_COLS)
+    # Even when both APIs fail, write a header-only CSV. Existing stale values
+    # are cleared, and get_auto_injury_adjustment() will return neutral.
+    df.to_csv(AUTO_INJURY_ADJUSTMENTS_CSV, index=False, encoding="utf-8-sig")
+    pd.DataFrame(players, columns=INJURY_V22_PLAYER_COLS).to_csv(
+        INJURY_V22_DETAIL_CSV, index=False, encoding="utf-8-sig")
+    print("INJURY_V22:", meta["feed_state"],
+          "scheduled_teams=", meta["scheduled_teams"],
+          "reported_players=", meta["injury_rows"],
+          "game_team_reports=", len(rows),
+          "auto_points=0 (shadow observation only)")
+    if meta["feed_error"]:
+        print("INJURY_V22_WARNING:", meta["feed_error"])
+    if meta["schedule_requests_ok"] == 0:
+        print("INJURY_V22_WARNING: schedule unavailable, cleared stale auto injury rows")
     return df
 
 
