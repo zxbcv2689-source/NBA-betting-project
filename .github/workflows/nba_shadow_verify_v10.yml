@@ -6,6 +6,7 @@ permissions:
 on:
   workflow_dispatch:
   schedule:
+    - cron: '15 14 * * *' # 22:15 Taiwan time, retry
     - cron: '15 9 * * *' # 17:15 Taiwan time, after most NBA games are final
 
 concurrency:

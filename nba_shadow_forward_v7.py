@@ -220,7 +220,7 @@ def main():
         official = str(r.get("推薦內容", ""))
         row = {
             "影子建立時間台灣":now.isoformat(timespec="seconds"),"球員快照時間台灣":snap.isoformat(timespec="seconds"),
-            "來源檔SHA256":rawhash,"實驗版本":"zscore_ppg_v1_unvalidated","球季":SEASON,
+            "來源檔SHA256":rawhash,"實驗版本":"official_baseline_plus_ppg_v2_unvalidated","球季":SEASON,
             "預測目標日期":target,"game_id":str(r.get("game_id", "")),
             "台灣開賽時間":tip.isoformat(timespec="minutes"),"推薦等級":r.get("推薦等級", ""),
             "推薦類型":r.get("推薦類型", ""),"客隊":r.get("客隊", ""),"主隊":r.get("主隊", ""),

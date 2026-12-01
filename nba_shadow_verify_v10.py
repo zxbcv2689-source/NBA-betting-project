@@ -261,6 +261,20 @@ def csv_bytes(rows):
 
 def output_bytes(results):
     summary=make_summary(results)
+    versions=sorted({r.get('實驗版本','') for r in results})
+    summary['依實驗版本分組']={
+        version: make_summary([
+            r for r in results
+            if r.get('實驗版本','') == version
+        ])
+        for version in versions
+    }
+    summary['比較基準說明']=(
+        '影子預測以當時正式預測為基準再疊加球員指標。'
+        '舊實驗可能混合不同正式版本；'
+        '整體統計不代表v11相對舊版的改善幅度。'
+        '應優先查看各實驗版本分組。'
+    )
     return csv_bytes(results),(json.dumps(summary,ensure_ascii=False,sort_keys=True,indent=2)+'\n').encode('utf-8'),summary
 
 def git(*args, check=True):
