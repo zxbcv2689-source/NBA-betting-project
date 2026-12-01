@@ -19,7 +19,7 @@ from pathlib import Path
 
 TW = timezone(timedelta(hours=8))
 SEASON = 2027
-CANON_ABBR = {"SA": "SAS", "NY": "NYK", "GS": "GSW", "NO": "NOP", "UTAH": "UTA"}
+CANON_ABBR = {"SA": "SAS", "NY": "NYK", "GS": "GSW", "NO": "NOP", "UTAH": "UTA", "UT": "UTA", "WSH": "WAS", "PHO": "PHX"}
 # Hypothesis coefficients, NOT estimated from data and NOT probability/confidence.
 SPREAD_POINTS_PER_Z = 0.75
 TOTAL_POINTS_PER_Z = 0.50

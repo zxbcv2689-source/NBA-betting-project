@@ -86,7 +86,18 @@ def current_roster_component(team):
     scores, _ = _today_index()
     if scores is None:
         return 0.0
-    return scores.get(str(team).strip().upper(), 0.0)
+    code = str(team).strip().upper()
+    aliases = {
+        "SA": "SAS",
+        "NY": "NYK",
+        "GS": "GSW",
+        "NO": "NOP",
+        "UTAH": "UTA",
+        "UT": "UTA",
+        "WSH": "WAS",
+        "PHO": "PHX",
+    }
+    return scores.get(aliases.get(code, code), 0.0)
 
 
 def status():
