@@ -651,8 +651,8 @@
 401910084,2026-12-03 11:30,2026-12-03,Minnesota Timberwolves,LA Clippers,MIN,LAC,124,122,True,Final,,,,🔴 FINAL,
 401909450,2026-12-05 08:00,2026-12-05,Philadelphia 76ers,Atlanta Hawks,PHI,ATL,98,107,True,Final,,,,🔴 FINAL,NBA Cup - Quarterfinals
 401909451,2026-12-05 10:30,2026-12-05,San Antonio Spurs,Dallas Mavericks,SA,DAL,129,122,True,Final,,,,🔴 FINAL,NBA Cup - Quarterfinals
-401909452,2026-12-06 08:30,2026-12-06,Boston Celtics,Detroit Pistons,BOS,DET,102,91,False,In Progress,,,,🟢 LIVE,NBA Cup - Quarterfinals
-401909453,2026-12-06 11:00,2026-12-06,Memphis Grizzlies,Portland Trail Blazers,MEM,POR,0,0,False,Scheduled,-3.5,222.5,POR -3.5,⏳ Scheduled,NBA Cup - Quarterfinals
+401909452,2026-12-06 08:30,2026-12-06,Boston Celtics,Detroit Pistons,BOS,DET,117,103,True,Final,,,,🔴 FINAL,NBA Cup - Quarterfinals
+401909453,2026-12-06 11:00,2026-12-06,Memphis Grizzlies,Portland Trail Blazers,MEM,POR,51,42,False,Halftime,,,,🟢 LIVE,NBA Cup - Quarterfinals
 401910086,2026-12-04 08:30,2026-12-04,Washington Wizards,Miami Heat,WSH,MIA,121,125,True,Final,,,,🔴 FINAL,
 401910087,2026-12-04 09:00,2026-12-04,Cleveland Cavaliers,Chicago Bulls,CLE,CHI,116,104,True,Final,,,,🔴 FINAL,
 401910089,2026-12-04 11:00,2026-12-04,Utah Jazz,Portland Trail Blazers,UTAH,POR,109,118,True,Final,,,,🔴 FINAL,
