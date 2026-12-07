@@ -8,7 +8,6 @@ season,team,player_name,athlete_id,status,error
 2027,CHA,Kylan Boswell,4684269,no_2027_stats,
 2027,CHA,Michael Ajayi,5176517,no_2027_stats,
 2027,CHI,Orlando Robinson,4593049,no_2027_stats,
-2027,CLE,Ernest Udeh Jr.,5106261,no_2027_stats,
 2027,CLE,Nae'Qwan Tomlin,5106268,no_2027_stats,
 2027,DAL,Dereck Lively II,4683688,no_2027_stats,
 2027,DAL,Tarik Biberovic,5148538,unresolved_404,RuntimeError: 404 Client Error: Not Found for url: https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/5148538/stats?season=2027&s
