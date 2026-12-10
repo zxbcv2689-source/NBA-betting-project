@@ -1,9 +1,9 @@
 {
-  "updated_tw": "2026-12-09T19:49:47+08:00",
+  "updated_tw": "2026-12-10T22:42:25+08:00",
   "source": "ESPN team roster API",
   "teams": 30,
   "players": 529,
-  "new_changes": 3,
+  "new_changes": 0,
   "baseline_only": false,
   "feeds_prediction_model": false
 }

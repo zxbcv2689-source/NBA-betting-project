@@ -666,9 +666,9 @@
 401937079,2026-12-09 08:00,2026-12-09,Boston Celtics,Atlanta Hawks,BOS,ATL,111,97,True,Final,,,,🔴 FINAL,NBA Cup - Semifinals
 401937080,2026-12-09 10:30,2026-12-09,San Antonio Spurs,Memphis Grizzlies,SA,MEM,109,91,True,Final,,,,🔴 FINAL,NBA Cup - Semifinals
 401937107,2026-12-11 08:00,2026-12-11,New York Knicks,Charlotte Hornets,NY,CHA,0,0,False,Scheduled,4.5,208.5,NY -4.5,⏳ Scheduled,
-401937108,2026-12-11 08:00,2026-12-11,Chicago Bulls,Orlando Magic,CHI,ORL,0,0,False,Scheduled,-7.5,221.5,ORL -7.5,⏳ Scheduled,
-401937109,2026-12-11 08:00,2026-12-11,Indiana Pacers,Washington Wizards,IND,WSH,0,0,False,Scheduled,4.5,232.5,IND -4.5,⏳ Scheduled,
-401938680,2026-12-11 08:00,2026-12-11,Detroit Pistons,Philadelphia 76ers,DET,PHI,0,0,False,Scheduled,-5.5,213.5,PHI -5.5,⏳ Scheduled,
+401937108,2026-12-11 08:00,2026-12-11,Chicago Bulls,Orlando Magic,CHI,ORL,0,0,False,Scheduled,-8.5,221.5,ORL -8.5,⏳ Scheduled,
+401937109,2026-12-11 08:00,2026-12-11,Indiana Pacers,Washington Wizards,IND,WSH,0,0,False,Scheduled,4.5,233.5,IND -4.5,⏳ Scheduled,
+401938680,2026-12-11 08:00,2026-12-11,Detroit Pistons,Philadelphia 76ers,DET,PHI,0,0,False,Scheduled,-4.5,213.5,PHI -4.5,⏳ Scheduled,
 401937110,2026-12-11 08:30,2026-12-11,New Orleans Pelicans,Brooklyn Nets,NO,BKN,0,0,False,Scheduled,-1.5,231.5,BKN -1.5,⏳ Scheduled,
 401937111,2026-12-11 08:30,2026-12-11,Cleveland Cavaliers,Miami Heat,CLE,MIA,0,0,False,Scheduled,-1.5,235.5,MIA -1.5,⏳ Scheduled,
 401937112,2026-12-11 09:00,2026-12-11,Toronto Raptors,Milwaukee Bucks,TOR,MIL,0,0,False,Scheduled,6.5,226.5,TOR -6.5,⏳ Scheduled,
@@ -676,8 +676,8 @@
 401937113,2026-12-11 10:00,2026-12-11,Oklahoma City Thunder,Phoenix Suns,OKC,PHX,0,0,False,Scheduled,3.5,220.5,OKC -3.5,⏳ Scheduled,
 401937114,2026-12-11 11:00,2026-12-11,Denver Nuggets,Golden State Warriors,DEN,GS,0,0,False,Scheduled,1.5,231.5,DEN -1.5,⏳ Scheduled,
 401937115,2026-12-11 11:00,2026-12-11,Utah Jazz,Los Angeles Lakers,UTAH,LAL,0,0,False,Scheduled,-6.5,222.5,LAL -6.5,⏳ Scheduled,
-401937116,2026-12-11 11:00,2026-12-11,Minnesota Timberwolves,Sacramento Kings,MIN,SAC,0,0,False,Scheduled,9.5,216.5,MIN -9.5,⏳ Scheduled,
-401937117,2026-12-11 11:30,2026-12-11,Houston Rockets,LA Clippers,HOU,LAC,0,0,False,Scheduled,8.5,220.5,HOU -8.5,⏳ Scheduled,
+401937116,2026-12-11 11:00,2026-12-11,Minnesota Timberwolves,Sacramento Kings,MIN,SAC,0,0,False,Scheduled,9.5,217.5,MIN -9.5,⏳ Scheduled,
+401937117,2026-12-11 11:30,2026-12-11,Houston Rockets,LA Clippers,HOU,LAC,0,0,False,Scheduled,9.5,220.5,HOU -9.5,⏳ Scheduled,
 401937103,2026-12-08 08:00,2026-12-08,Miami Heat,Indiana Pacers,MIA,IND,110,138,True,Final,,,,🔴 FINAL,
 401937104,2026-12-08 08:30,2026-12-08,Charlotte Hornets,Toronto Raptors,CHA,TOR,111,117,True,Final,,,,🔴 FINAL,
 401937105,2026-12-08 09:00,2026-12-08,Brooklyn Nets,Chicago Bulls,BKN,CHI,118,91,True,Final,,,,🔴 FINAL,
