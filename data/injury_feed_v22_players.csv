@@ -1,97 +1,91 @@
 ﻿team_abbr,player_id,player_name,status,detail,reported_at,snapshot_tw,data_state,source
-ATL,,Luguentz Dort,Out,Shoulder Sprain Arm,2026-12-14T00:11Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-ATL,,Jalen Johnson,Out,Ankle Sprain Leg,2026-12-14T00:06Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-ATL,,Mouhamed Gueye,Out,Foot Fracture Leg,2026-12-11T20:12Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-ATL,,Asa Newell,Out,Toe Leg,2026-11-17T21:16Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-ATL,,CJ McCollum,Out,Calf Strain Leg,2026-11-17T21:08Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-ATL,,Henri Veesaar,Out,Knee Leg,2026-09-21T19:50Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-BOS,,Neemias Queta,Out,Rest Other,2026-12-13T18:58Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-BOS,,Paul George,Out,Rest Other,2026-12-13T18:54Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-BOS,,Payton Pritchard,Out,Personal Other,2026-12-13T15:25Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-BKN,,Grant Nelson,Day-To-Day,Ankle Sprain Leg,2026-12-14T14:22Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-BKN,,Moritz Wagner,Out,Knee Soreness Leg,2026-12-09T21:34Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-BKN,,Nolan Traore,Out,Hamstring Strain Leg,2026-11-23T15:22Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-CHA,,Kon Knueppel,Out,Hamstring Strain Leg,2026-12-10T22:44Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-CHI,,Leonard Miller,Out,Illness Other,2026-12-13T18:07Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-CHI,,Norman Powell,Out,Hamstring Leg,2026-12-12T20:37Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-CHI,,Caleb Wilson,Out,Hand Arm,2026-12-10T16:41Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-CLE,,Norchad Omier,Out,Foot Surgery Leg,2026-12-01T19:07Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-CLE,,Nae'Qwan Tomlin,Out,Back Torso,2026-11-30T18:16Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-DAL,,Kyrie Irving,Day-To-Day,Thumb Not Specified Arm,2026-12-13T23:28Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-DAL,,Moussa Cisse,Day-To-Day,Shoulder Sprain Arm,2026-12-13T23:25Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-DAL,,Sergio de Larrea,Out,Knee Strain Leg,2026-12-13T23:22Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-DAL,,Jett Howard,Day-To-Day,Knee Leg,2026-12-13T16:32Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-DAL,,Dereck Lively II,Out,Foot Surgery Leg,2026-12-07T15:11Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-DAL,,Tarik Biberovic,Out,Heel Inflammation Leg,2026-12-01T23:22Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-DEN,,Spencer Jones,Out,Thumb Sprain Arm,2026-12-02T22:45Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-DET,,Paul Reed,Out,Ankle Sprain Leg,2026-12-12T21:43Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-DET,,Javonte Green,Out,Groin Strain Groin,2026-12-12T21:42Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-DET,,Jalen Duren,Out,Ankle Sprain Leg,2026-12-12T21:40Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-DET,,Cade Cunningham,Out,Knee Leg,2026-12-10T20:24Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-DET,,Taurean Prince,Out,Knee Surgery Leg,2026-11-24T18:33Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-GSW,,Gary Payton II,Day-To-Day,Knee Inflammation Leg,2026-12-13T22:35Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-GSW,,Draymond Green,Day-To-Day,Shoulder Not Specified Arm,2026-12-13T22:26Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-GSW,,Moses Moody,Out,Knee Surgery Leg,2026-12-11T01:09Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-GSW,,Jimmy Butler III,Out,Knee Surgery Leg,2026-12-11T01:02Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-GSW,,Kristaps Porzingis,Out,Illness Other,2026-11-06T21:26Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-IND,,Tyrese Haliburton,Out,Calf Soreness Leg,2026-12-13T20:27Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-IND,,Quenton Jackson,Out,Foot Fracture Leg,2026-12-04T18:42Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-IND,,Ben Sheppard,Out,Knee Leg,2026-10-28T21:41Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-LAC,,Yanic Konan Niederhauser,Out,Toe Soreness Leg,2026-12-11T01:50Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-LAC,,Bradley Beal,Out,Knee Inflammation Leg,2026-10-15T01:03Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-LAC,,Jordan Miller,Out,Shoulder Surgery Arm,2026-08-26T20:04Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-LAL,,Luka Doncic,Out,Calf Bruise Leg,2026-12-14T01:05Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-MEM,,Ty Jerome,Out,Hamstring Strain Leg,2026-12-10T19:22Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-MEM,,Cameron Boozer,Out,Ankle Sprain Leg,2026-11-23T23:07Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-MEM,,GG Jackson,Out,Foot Surgery Leg,2026-11-17T23:18Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-MEM,,Richie Saunders,Out,Knee Surgery Leg,2026-11-07T17:24Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-MIA,,Pelle Larsson,Day-To-Day,Ankle Leg,2026-12-13T22:14Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-MIL,,Gary Trent Jr.,Day-To-Day,Groin Soreness Groin,2026-12-13T23:33Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-MIL,,Kyle Kuzma,Day-To-Day,Groin Soreness Groin,2026-12-13T23:30Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-MIL,,Myles Turner,Out,Knee Sprain Leg,2026-11-30T19:18Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-MIN,,Terrence Shannon Jr.,Day-To-Day,Wrist Bruise Arm,2026-12-13T23:58Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-MIN,,Joan Beringer,Day-To-Day,Knee Soreness Leg,2026-12-13T23:57Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-MIN,,LaMelo Ball,Out,Ankle Sprain Leg,2026-12-13T23:55Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-MIN,,Jaylen Clark,Out,Hamstring Strain Leg,2026-12-13T23:54Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-MIN,,Donte DiVincenzo,Out,Achilles Surgery Leg,2026-12-07T20:00Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-MIN,,Anthony Edwards,Out,Knee Surgery Leg,2026-10-29T18:33Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-NOP,,Bennedict Mathurin,Out,Foot Leg,2026-12-14T01:08Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-NOP,,Karlo Matkovic,Out,Achilles Soreness Leg,2026-12-14T01:07Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-NYK,,Jalen Brunson,Day-To-Day,Wrist Soreness Arm,2026-12-14T02:54Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-NYK,,Miles McBride,Out,Groin Groin,2026-12-11T21:58Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-NYK,,Jordan Clarkson,Out,Foot Plantar Fasciitis Leg,2026-12-11T21:56Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-OKC,,Isaiah Hartenstein,Out,Back Spasms Torso,2026-12-13T19:23Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-OKC,,Jalen Williams,Out,Leg Fracture Leg,2026-11-23T18:43Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-OKC,,Thomas Sorber,Out,Knee Leg,2026-11-18T00:01Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-OKC,,Cason Wallace,Out,Shoulder Surgery Arm,2026-10-31T01:16Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-OKC,,Chet Holmgren,Out,Knee Leg,2026-10-31T01:02Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-ORL,,Franz Wagner,Out,Ankle Sprain Leg,2026-12-13T21:38Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-ORL,,Izaiyah Nelson,Out,Ankle Surgery Leg,2026-12-11T04:48Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-ORL,,Noah Penda,Out,Hamstring Strain Leg,2026-12-05T17:15Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-ORL,,Jonathan Isaac,Out,Knee Not Specified Leg,2026-12-05T17:14Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-ORL,,Paolo Banchero,Out,Ankle Sprain Leg,2026-12-04T17:10Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-PHI,,Dominick Barlow,Day-To-Day,Knee Sprain Leg,2026-12-13T22:16Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-PHI,,Jaylen Brown,Out,Hamstring Leg,2026-12-13T22:14Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-PHI,,Dean Wade,Out,Hamstring Leg,2026-12-13T22:13Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-PHI,,Ariel Hukporti,Out,Achilles Surgery Leg,2026-10-06T19:17Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-PHX,,Luke Kennard,Out,Back Torso,2026-12-14T14:24Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-PHX,,Khaman Maluach,Day-To-Day,Ankle Sprain Leg,2026-12-14T00:43Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-PHX,,Mark Williams,Out,Shoulder Surgery Arm,2026-09-11T16:03Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-POR,,Damian Lillard,Out,Calf Soreness Leg,2026-12-13T01:56Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-POR,,Jrue Holiday,Out,Shoulder Strain Arm,2026-12-12T01:18Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-POR,,Vit Krejci,Out,Ankle Leg,2026-11-11T19:56Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-POR,,Shaedon Sharpe,Out,Knee Surgery Leg,2026-08-24T20:23Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-SAC,,Keegan Murray,Out,Ankle Leg,2026-12-13T21:29Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-SAC,,Ben Simmons,Out,Achilles Surgery Leg,2026-10-21T04:22Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-SAS,,Dylan Harper,Out,Ankle Soreness Leg,2026-12-13T23:17Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-SAS,,De'Aaron Fox,Out,Hamstring Leg,2026-12-12T23:31Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-SAS,,Keldon Johnson,Out,Hamstring Strain Leg,2026-12-10T16:22Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-SAS,,Jayden Quaintance,Out,Knee Surgery Leg,2026-12-03T23:20Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-TOR,,Collin Murray-Boyles,Out,Lower Leg Bruise Leg,2026-12-13T19:13Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-TOR,,Trayce Jackson-Davis,Out,Ankle Sprain Leg,2026-12-07T15:38Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-UTA,,Jaren Jackson Jr.,Out,Knee Not Specified Leg,2026-12-14T00:08Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-UTA,,Josh Green,Out,Ankle Sprain Leg,2026-12-05T21:34Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-WAS,,Kyshawn George,Day-To-Day,Wrist Bruise Arm,2026-12-13T21:58Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-WAS,,Tristan Vukcevic,Out,Hip Pinched Nerve Torso,2026-12-02T20:48Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-WAS,,Justin Champagnie,Out,Foot Not Specified Leg,2026-10-28T18:38Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
-WAS,,Jamir Watkins,Out,Knee Surgery Leg,2026-07-30T20:11Z,2026-12-14 22:41:12,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+ATL,,Jalen Johnson,Out,Ankle Sprain Leg,2026-12-14T23:24Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+ATL,,Mouhamed Gueye,Out,Foot Fracture Leg,2026-12-11T20:12Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+ATL,,Asa Newell,Out,Toe Leg,2026-11-17T21:16Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+ATL,,CJ McCollum,Out,Calf Strain Leg,2026-11-17T21:08Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+ATL,,Henri Veesaar,Out,Knee Leg,2026-09-21T19:50Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+BOS,,Mitchell Robinson,Out,Rest Other,2026-12-14T17:43Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+BOS,,Payton Pritchard,Out,Personal Other,2026-12-14T17:38Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+BOS,,Jayson Tatum,Out,Rest Other,2026-12-14T17:34Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+BKN,,Trey Murphy III,Out,Knee Leg,2026-12-14T18:06Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+BKN,,Moritz Wagner,Out,Knee Soreness Leg,2026-12-09T21:34Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+BKN,,Nolan Traore,Out,Hamstring Strain Leg,2026-11-23T15:22Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+CHA,,Kon Knueppel,Out,Hamstring Strain Leg,2026-12-10T22:44Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+CHI,,Leonard Miller,Out,Illness Other,2026-12-14T21:58Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+CHI,,Caleb Wilson,Out,Hand Arm,2026-12-10T16:41Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+CLE,,Nae'Qwan Tomlin,Out,Back Torso,2026-12-14T22:05Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+DAL,,Kyrie Irving,Out,Thumb Not Specified Arm,2026-12-14T23:04Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+DAL,,Sergio de Larrea,Out,Knee Strain Leg,2026-12-13T23:22Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+DAL,,Jett Howard,Day-To-Day,Knee Leg,2026-12-13T16:32Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+DAL,,Dereck Lively II,Out,Foot Surgery Leg,2026-12-07T15:11Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+DAL,,Tarik Biberovic,Out,Heel Inflammation Leg,2026-12-01T23:22Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+DEN,,Spencer Jones,Out,Thumb Sprain Arm,2026-12-02T22:45Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+DET,,Jalen Duren,Out,Ankle Sprain Leg,2026-12-14T22:39Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+DET,,Javonte Green,Out,Groin Strain Groin,2026-12-14T18:25Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+DET,,Paul Reed,Out,Ankle Sprain Leg,2026-12-14T18:23Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+DET,,Cade Cunningham,Out,Knee Leg,2026-12-10T20:24Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+DET,,Taurean Prince,Out,Knee Surgery Leg,2026-11-24T18:33Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+GSW,,Moses Moody,Out,Knee Surgery Leg,2026-12-11T01:09Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+GSW,,Jimmy Butler III,Out,Knee Surgery Leg,2026-12-11T01:02Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+GSW,,Kristaps Porzingis,Out,Illness Other,2026-11-06T21:26Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+HOU,,Alperen Sengun,Out,Illness Other,2026-12-15T00:36Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+HOU,,Fred VanVleet,Out,Knee Leg,2026-12-14T19:12Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+IND,,Tyrese Haliburton,Day-To-Day,Calf Soreness Leg,2026-12-14T15:13Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+IND,,Quenton Jackson,Out,Foot Fracture Leg,2026-12-04T18:42Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+IND,,Ben Sheppard,Out,Knee Leg,2026-10-28T21:41Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+LAC,,Bradley Beal,Out,Knee Inflammation Leg,2026-10-15T01:03Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+LAC,,Jordan Miller,Out,Shoulder Surgery Arm,2026-08-26T20:04Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+LAL,,Luka Doncic,Out,Calf Bruise Leg,2026-12-15T01:24Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+LAL,,Bronny James,Out,Illness Other,2026-12-14T21:04Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+MEM,,Karim Lopez,Out,Hamstring Strain Leg,2026-12-14T16:08Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+MEM,,Ty Jerome,Out,Hamstring Strain Leg,2026-12-10T19:22Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+MEM,,Cameron Boozer,Out,Ankle Sprain Leg,2026-11-23T23:07Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+MEM,,GG Jackson,Out,Foot Surgery Leg,2026-11-17T23:18Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+MEM,,Richie Saunders,Out,Knee Surgery Leg,2026-11-07T17:24Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+MIL,,Kyle Kuzma,Out,Groin Soreness Groin,2026-12-14T19:15Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+MIL,,Jaime Jaquez Jr.,Out,Ankle Inflammation Leg,2026-12-14T19:12Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+MIL,,Myles Turner,Out,Knee Sprain Leg,2026-11-30T19:18Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+MIN,,Jaylen Clark,Out,Hamstring Strain Leg,2026-12-14T18:48Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+MIN,,Terrence Shannon Jr.,Out,Wrist Bruise Arm,2026-12-14T18:46Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+MIN,,Donte DiVincenzo,Out,Achilles Surgery Leg,2026-12-07T20:00Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+MIN,,Anthony Edwards,Out,Knee Surgery Leg,2026-10-29T18:33Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+NOP,,Bennedict Mathurin,Out,Foot Plantar Fasciitis Leg,2026-12-14T20:51Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+NOP,,Karlo Matkovic,Out,Achilles Soreness Leg,2026-12-14T20:48Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+NYK,,Jalen Brunson,Day-To-Day,Wrist Arm,2026-12-15T02:13Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+NYK,,Miles McBride,Out,Groin Groin,2026-12-14T18:39Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+NYK,,Jordan Clarkson,Out,Foot Plantar Fasciitis Leg,2026-12-11T21:56Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+OKC,,Isaiah Hartenstein,Day-To-Day,Back Spasms Torso,2026-12-14T15:11Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+OKC,,Jalen Williams,Out,Leg Fracture Leg,2026-11-23T18:43Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+OKC,,Thomas Sorber,Out,Knee Leg,2026-11-18T00:01Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+OKC,,Cason Wallace,Out,Shoulder Surgery Arm,2026-10-31T01:16Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+OKC,,Chet Holmgren,Out,Knee Leg,2026-10-31T01:02Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+ORL,,Franz Wagner,Out,Ankle Sprain Leg,2026-12-13T21:38Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+ORL,,Izaiyah Nelson,Out,Ankle Surgery Leg,2026-12-11T04:48Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+ORL,,Noah Penda,Out,Hamstring Strain Leg,2026-12-05T17:15Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+ORL,,Jonathan Isaac,Out,Knee Not Specified Leg,2026-12-05T17:14Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+ORL,,Paolo Banchero,Out,Ankle Sprain Leg,2026-12-04T17:10Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+PHI,,Jaylen Brown,Out,Hamstring Leg,2026-12-14T20:35Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+PHI,,Dean Wade,Out,Hamstring Leg,2026-12-13T22:13Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+PHI,,Ariel Hukporti,Out,Achilles Surgery Leg,2026-10-06T19:17Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+PHX,,Luke Kennard,Out,Back Torso,2026-12-15T02:12Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+PHX,,Koa Peat,Out,Ankle Soreness Leg,2026-12-15T00:24Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+PHX,,Mark Williams,Out,Shoulder Surgery Arm,2026-09-11T16:03Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+POR,,Jrue Holiday,Out,Shoulder Strain Arm,2026-12-15T01:11Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+POR,,Damian Lillard,Out,Calf Soreness Leg,2026-12-15T01:06Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+POR,,Toumani Camara,Day-To-Day,Illness Other,2026-12-15T01:06Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+POR,,Vit Krejci,Out,Ankle Leg,2026-11-11T19:56Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+POR,,Shaedon Sharpe,Out,Knee Surgery Leg,2026-08-24T20:23Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+SAC,,Keegan Murray,Day-To-Day,Ankle Leg,2026-12-14T15:18Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+SAC,,Ben Simmons,Out,Achilles Surgery Leg,2026-10-21T04:22Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+SAS,,Dylan Harper,Day-To-Day,Ankle Soreness Leg,2026-12-14T22:32Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+SAS,,Luke Kornet,Out,Personal Other,2026-12-14T22:28Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+SAS,,Jayden Quaintance,Out,Knee Surgery Leg,2026-12-14T22:27Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+SAS,,De'Aaron Fox,Out,Hamstring Strain Leg,2026-12-14T17:28Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+SAS,,Keldon Johnson,Out,Hamstring Strain Leg,2026-12-10T16:22Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+TOR,,Collin Murray-Boyles,Out,Lower Leg Bruise Leg,2026-12-14T22:38Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+TOR,,RJ Barrett,Out,Hamstring Leg,2026-12-14T17:51Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+TOR,,Trayce Jackson-Davis,Out,Ankle Sprain Leg,2026-12-07T15:38Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+UTA,,Josh Green,Out,Ankle Sprain Leg,2026-12-05T21:34Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+WAS,,Tristan Vukcevic,Out,Hip Pinched Nerve Torso,2026-12-02T20:48Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+WAS,,Justin Champagnie,Out,Foot Not Specified Leg,2026-10-28T18:38Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
+WAS,,Jamir Watkins,Out,Knee Surgery Leg,2026-07-30T20:11Z,2026-12-15 10:30:11,REPORTED_NOT_FINAL_LINEUP,espn_league_injuries
