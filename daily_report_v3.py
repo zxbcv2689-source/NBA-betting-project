@@ -1,3 +1,46 @@
+# Daily computation entry. The retained V3 functions below support historical imports.
+def main():
+    import fcntl
+    import json
+    import os
+    import sys
+    from pathlib import Path
+    project = Path(__file__).resolve().parent
+    engine = project if (project / 'PRIVATE_ONLY').is_file() else project / 'private_cloud' / 'active'
+    if not (engine / 'PRIVATE_ONLY').is_file():
+        raise SystemExit('缺少私人計算模組與賽前紀錄。請使用完整的 VS Code 專案或私人雲端工作流程。')
+    previous = Path.cwd()
+    sys.path.insert(0, str(engine))
+    with Path(__file__).open('rb') as source:
+        fcntl.flock(source.fileno(), fcntl.LOCK_EX)
+        try:
+            os.chdir(engine)
+            import runner
+            import board
+            import new_metrics
+            from render_public import render
+            if '--render-only' not in sys.argv:
+                runner.run()
+            daily, ranked = board.build(Path('data'))
+            Path('DAILY.md').write_text(daily)
+            Path('data/rankings.json').write_text(json.dumps(ranked, ensure_ascii=False, indent=2)+'\n')
+            new_metrics.update()
+            html = render()
+            target = engine / 'daily-v4.html' if engine == project else project / 'reports' / 'daily_report_v3.html'
+            target.parent.mkdir(exist_ok=True)
+            tmp = target.with_suffix('.html.tmp')
+            tmp.write_text(html, encoding='utf-8')
+            tmp.replace(target)
+            print('已更新', target)
+        finally:
+            os.chdir(previous)
+            sys.path.pop(0)
+            fcntl.flock(source.fileno(), fcntl.LOCK_UN)
+
+if __name__ == '__main__':
+    main()
+    raise SystemExit(0)
+
 # daily_report_v3.py
 # NBA 預測分析專案
 # NBA_CROSS_SEASON_FIX_TESTED_20261108
@@ -5285,7 +5328,7 @@ def nba_saved_slate_html(target):
             '不會改盤口或事後重排。實際結果請見下方驗證區。</p>'
             '<div class="final-wrap">' + ''.join(cards) + '</div>')
 
-def main():
+def _retired_v3_main():
     global TOMORROW_TW
     TOMORROW_TW = nba_choose_prediction_day()
     total_start = time.time()
@@ -5391,7 +5434,3 @@ def main():
 
     print("\n完成。")
     print("總耗時：", round(time.time() - total_start, 2), "秒")
-
-
-if __name__ == "__main__":
-    main()
