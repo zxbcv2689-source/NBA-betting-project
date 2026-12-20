@@ -1,9 +1,21 @@
 ﻿team_abbr,team_name,adjust,note,source,created_at
-ATL,Atlanta Hawks,0.0,ESPN 通報：Aaron Wiggins (Out)；Mouhamed Gueye (Out)；CJ McCollum (Out)；Jalen Johnson (Out)；Asa Newell (Out)；Henri Veesaar (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 10:06:10
-CHA,Charlotte Hornets,0.0,ESPN 通報：Kon Knueppel (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 10:06:10
-CHI,Chicago Bulls,0.0,ESPN 通報：Noa Essengue (Out)；Jalen Smith (Out)；Caleb Wilson (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 10:06:10
-DAL,Dallas Mavericks,0.0,ESPN 通報：Sergio de Larrea (Out)；Tarik Biberovic (Out)；Jett Howard (Out)；Kyrie Irving (Out)；P.J. Washington (Out)；Dereck Lively II (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 10:06:10
-DEN,Denver Nuggets,0.0,ESPN 通報：Trevon Brazile (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 10:06:10
-LAL,Los Angeles Lakers,0.0,ESPN 通報：Matisse Thybulle (Out)；Adou Thiero (Out)；Bronny James (Out)；Luka Doncic (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 10:06:10
-ORL,Orlando Magic,0.0,ESPN 通報：Noah Penda (Out)；Jonathan Isaac (Out)；Paolo Banchero (Out)；Franz Wagner (Out)；Izaiyah Nelson (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 10:06:10
-POR,Portland Trail Blazers,0.0,ESPN 通報：Damian Lillard (Out)；Vit Krejci (Out)；Shaedon Sharpe (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 10:06:10
+ATL,Atlanta Hawks,0.0,ESPN 通報：Aaron Wiggins (Out)；Mouhamed Gueye (Out)；CJ McCollum (Out)；Jalen Johnson (Out)；Asa Newell (Out)；Henri Veesaar (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+BKN,Brooklyn Nets,0.0,ESPN 通報：Nolan Traore (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+BOS,Boston Celtics,0.0,ESPN 通報：Neemias Queta (Day-To-Day)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+CLE,Cleveland Cavaliers,0.0,ESPN 通報：Nae'Qwan Tomlin (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+DET,Detroit Pistons,0.0,ESPN 通報：Javonte Green (Out)；Paul Reed (Out)；Jalen Duren (Day-To-Day)；Cade Cunningham (Out)；Taurean Prince (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+GSW,Golden State Warriors,0.0,ESPN 通報：Gui Santos (Day-To-Day)；De'Anthony Melton (Day-To-Day)；Draymond Green (Day-To-Day)；Stephen Curry (Day-To-Day)；Moses Moody (Out)；Jimmy Butler III (Out)；另有 1 人（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+HOU,Houston Rockets,0.0,ESPN 通報：Steven Adams (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+IND,Indiana Pacers,0.0,ESPN 通報：Braden Smith (Day-To-Day)；Johnny Furphy (Out)；Tyrese Haliburton (Out)；Quenton Jackson (Out)；Ben Sheppard (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+LAC,LA Clippers,0.0,ESPN 通報：Yanic Konan Niederhauser (Out)；Isaiah Jackson (Day-To-Day)；Brandon Ingram (Day-To-Day)；Aaron Gordon (Out)；Bradley Beal (Out)；Jordan Miller (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+MEM,Memphis Grizzlies,0.0,ESPN 通報：Karim Lopez (Out)；Quinten Post (Out)；Cameron Boozer (Out)；Lawson Lovering (Day-To-Day)；Ty Jerome (Out)；GG Jackson (Out)；另有 1 人（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+MIA,Miami Heat,0.0,ESPN 通報：Andrew Wiggins (Day-To-Day)；Davion Mitchell (Day-To-Day)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+MIL,Milwaukee Bucks,0.0,ESPN 通報：Nate Ament (Day-To-Day)；Caris LeVert (Day-To-Day)；Jaime Jaquez Jr. (Out)；Myles Turner (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+NOP,New Orleans Pelicans,0.0,ESPN 通報：Bennedict Mathurin (Out)；Karlo Matkovic (Out)；Bryce McGowens (Day-To-Day)；Trendon Watford (Day-To-Day)；AJ Johnson (Day-To-Day)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+OKC,Oklahoma City Thunder,0.0,ESPN 通報：Alex Caruso (Out)；Jaylin Williams (Day-To-Day)；Ajay Mitchell (Out)；Jalen Williams (Out)；Thomas Sorber (Out)；Cason Wallace (Out)；另有 1 人（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+PHX,Phoenix Suns,0.0,ESPN 通報：Luke Kennard (Out)；Koa Peat (Out)；Collin Gillespie (Out)；Dillon Brooks (Day-To-Day)；Mark Williams (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+SAC,Sacramento Kings,0.0,ESPN 通報：Keegan Murray (Out)；Ben Simmons (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+SAS,San Antonio Spurs,0.0,ESPN 通報：Tobias Harris (Out)；Jayden Quaintance (Out)；De'Aaron Fox (Out)；Keldon Johnson (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+TOR,Toronto Raptors,0.0,ESPN 通報：Jamison Battle (Day-To-Day)；Jakob Poeltl (Day-To-Day)；Jamal Shead (Day-To-Day)；Scottie Barnes (Out)；Kawhi Leonard (Out)；Kevin McCullar Jr. (Day-To-Day)；另有 1 人（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+UTA,Utah Jazz,0.0,ESPN 通報：Darryn Peterson (Out)；Josh Green (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
+WAS,Washington Wizards,0.0,ESPN 通報：Tre Johnson (Day-To-Day)；Anthony Davis (Day-To-Day)；Tristan Vukcevic (Out)；Justin Champagnie (Out)；Jamir Watkins (Out)（非最終出賽名單）,espn_league_injuries_v22_observe_only,2026-12-20 13:28:24
