@@ -4,13 +4,11 @@ season,team,player_name,athlete_id,status,error
 2027,ATL,Rafael Castro,4684443,no_2027_stats,
 2027,CHA,Kylan Boswell,4684269,no_2027_stats,
 2027,CHA,Michael Ajayi,5176517,no_2027_stats,
-2027,CHI,Orlando Robinson,4593049,no_2027_stats,
 2027,CLE,Nae'Qwan Tomlin,5106268,no_2027_stats,
 2027,DAL,Dereck Lively II,4683688,no_2027_stats,
 2027,DAL,Tarik Biberovic,5148538,unresolved_404,RuntimeError: 404 Client Error: Not Found for url: https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/5148538/stats?season=2027&s
 2027,DEN,Derrick Jones Jr.,3936099,current_team_not_in_stats,
 2027,DEN,Kris Dunn,2991139,current_team_not_in_stats,
-2027,DEN,Rui Hachimura,4066648,current_team_not_in_stats,
 2027,DET,Ugonna Onyenso,5037878,no_2027_stats,
 2027,GSW,Jimmy Butler III,6430,no_2027_stats,
 2027,GSW,Kristaps Porzingis,3102531,no_2027_stats,
